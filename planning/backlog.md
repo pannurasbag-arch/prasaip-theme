@@ -3003,3 +3003,27 @@ Updates noted 10 Nov 2026: item 283 Google v DDC opinion opened (https://www.caf
 - **Date:** 28 Nov 2026 · **Lens:** Saturday general IP knowledge · **Target queries (GSC, 3 months):** "intellectual property search" (pos 14.7), "ipr public search" (34.8), "ip trademark search" (7.9), "intellectual property search india" (18.5). These currently land on navigating-intellectual-property-india, which is a general overview and does not answer them.
 - **Primary (opened 28 Nov):** IP India patent public search (fields checked), IP India Search Existing Trademarks page (TM search and AI/ML search), TM public search now OTP login, IP India design search, USPTO PPUBS notice (Sept 2022), USPTO TESS retirement (30 Nov 2023).
 - **Status:** PUBLISHED 28 Nov 2026 (PR #52 merged 3c5a370, replaced #50 after the glossary merge; share JPG PR #53). Both caches purged, live verified, GSC indexing requested, IndexNow submitted, Bing not done (Webmaster signed out). Company LinkedIn urn:li:activity:7532330953394823168.
+
+## Items added 30 November 2026 (Monday, India patents and SEPs; 60 day sweep)
+
+### 362. Bristol Myers Squibb v Assistant Controller (Delhi HC, C.A.(COMM.IPD-PAT) 64/2024): method of treatment claims amended to composition claims, Section 59
+- **Date:** 19 Nov 2026 · **Bench:** Jyoti Singh J · **Area:** Indian patent prosecution / claim amendment (ss. 57, 59, 3(i))
+- **Summary:** Refusal of application 201617012873 set aside. "No blanket bar in law" on amending method of treatment claims to composition claims (para 22), following Allergan (2023) and Vogenx (22 May 2026). Specification supported a two antibody composition at fixed doses (para 27). Remanded on 2(1)(ja), 10(4) and 3(e), decision within 3 months (para 28). Does not discuss AbbVie (Amit Bansal J, 16 Apr 2025), which upheld refusal of a similar conversion that dropped the disease. Article also covers Regeneron v Controller (Madras HC, CMA(PT) 10/2026, 28 Oct 2026, P.B. Balaji J): post grant Form 13 amendment restoring omitted SEQ ID features allowed.
+- **Primary (opened 30 Nov, full text):** https://indiankanoon.org/doc/142393849/ ; AbbVie https://indiankanoon.org/doc/26511870/ ; Allergan https://indiankanoon.org/doc/159355253/ ; Vogenx https://indiankanoon.org/doc/8401819/ ; Regeneron https://indiankanoon.org/doc/126091594/ ; Patents Act ss. 57 and 59 (Indian Kanoon)
+- **Secondary:** SpicyIP weekly review 16 to 22 Nov 2026 (Regeneron summary); bananaip note on AbbVie
+- **Weekday lens:** Mon · **Priority:** High
+- **Status:** DRAFTED 30 Nov 2026, branch draft/patent-claim-amendment-india-section-59-bms, PR #56 (open, not merged). Author Praneetha K Rasbag.
+
+### 363. InterDigital VC Holdings v TCL (Delhi HC, CS(COMM) 133/2026): suppression objection heard before pro tem security
+- **Date:** 17 Nov 2026 · **Bench:** Tejas Karia J · **Area:** SEP / pro tem security / Delhi HC Patent Suit Rules 2022, Rule 3A(vii)
+- **Summary:** TCL objected that five refused foreign counterparts (one EP, four CN) and 12 abandoned CN applications were not disclosed in the plaint. Court decided to hear the plaintiffs on suppression first (para 7). Listed 10 Dec 2026. No finding yet. Update to item 276.
+- **Primary (opened):** https://indiankanoon.org/doc/101974620/
+- **Weekday lens:** Mon · **Priority:** Medium (watch; write after the 10 Dec ruling)
+- **Status:** open
+
+### 364. Vertex appeal against refusal of a cystic fibrosis drug application (Delhi HC)
+- **Date:** reported week of 16 Nov 2026 · **Area:** Pharma patents / refusal appeal
+- **Secondary:** https://spicyip.com/2026/11/vertex-appeals-to-delhi-high-court-against-patent-refusal-is-there-new-hope-for-cystic-fibrosis-patients-or-drug-patents.html
+- **Primary:** not opened. Appeal pending.
+- **Weekday lens:** Mon · **Priority:** Low (watch)
+- **Status:** open
