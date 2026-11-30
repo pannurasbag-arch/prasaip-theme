@@ -87,6 +87,7 @@ function prasa_ip_static_map() {
         'patent-suit-territorial-jurisdiction-delhi-sotkon' => 'patent-suit-territorial-jurisdiction-delhi-sotkon.html',
         'car-design-infringement-eu-jaguar-land-rover-v-byd' => 'car-design-infringement-eu-jaguar-land-rover-v-byd.html',
         'intellectual-property-search-free-databases' => 'intellectual-property-search-free-databases.html',
+        'patent-claim-amendment-india-section-59-bms' => 'patent-claim-amendment-india-section-59-bms.html',
         'patent-filing-report-2026-india-world' => 'patent-filing-report-2026-india-world.html',
         'iphone-duo-trademark-duolingo-surface-duo' => 'iphone-duo-trademark-duolingo-surface-duo.html',
         'gui-icon-design-registration-india' => 'gui-icon-design-registration-india.html',
