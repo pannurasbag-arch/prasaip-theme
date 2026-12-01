@@ -307,7 +307,7 @@ Rule: before writing any item, open and verify the primary source yourself. Item
 | 317 | open | Added 16 Nov 2026 scan. Report opened, order PDF not opened. Order date unclear. |
 | 318 | open | Added 16 Nov 2026 scan. Headline only. |
 | 319 | published https://www.prasaip.com/ipr-institution-ptab-merits-substantial-majority/ (17 Nov 2026) | Added 17 Nov 2026 scan. Memo PDF opened. PR #33. LinkedIn urn:li:share:7528316662870208512. Update line for the 20 Oct discretionary denial article still pending owner decision. |
-| 320 | open | Added 17 Nov 2026 scan. Opinion PDF opened by scan agent. Precedential per court list. |
+| 320 | published | https://www.prasaip.com/obviousness-prior-art-purpose-in-re-netlist/ (1 Dec 2026, PR #57). Added 17 Nov 2026 scan. Opinion PDF opened by scan agent. Precedential per court list. |
 | 321 | open | Added 17 Nov 2026 scan. Opinion PDF opened by scan agent. |
 | 322 | open | Added 17 Nov 2026 scan. Secondary only. Judgment URL not found. |
 | 323 | open | Added 17 Nov 2026 scan. Secondary only. Judgment date unverified. |
@@ -2809,6 +2809,7 @@ Updates noted 10 Nov 2026: item 283 Google v DDC opinion opened (https://www.caf
 - **Summary:** PTAB obviousness rulings on US 11,093,417 and 9,858,215 affirmed. Question is whether the combination works for the claimed invention's purpose. In re Gordon read narrowly.
 - **Primary:** https://www.cafc.uscourts.gov/opinions-orders/25-1286.OPINION.11-13-2026_2786049.pdf · **Secondary:** https://ipwatchdog.com/2026/11/16/federal-circuit-upholds-ptab-obviousness-ruling-against-memory-module-patents/
 - **Lens:** Tue · **Priority:** High
+- **Status:** PUBLISHED 1 Dec 2026, https://www.prasaip.com/obviousness-prior-art-purpose-in-re-netlist/ (PR #57, merge da70d8c). LinkedIn urn:li:activity:7533412507806298112. Slug obviousness-prior-art-purpose-in-re-netlist. Author Sanath V Madgula. Primary opened via fetch (CAFC PDF, pages 2, 8 to 12). Precedential status taken from IPWatchdog, not seen on the PDF text.
 
 ### 321. Traxcell v Cellco (Fed. Cir. No. 2025-1496): Rule 60(d)(1) action cannot undo an affirmed s.285 fee award in another court
 - **Date:** 16 Nov 2026 · **Bench:** Dyk, Chen, Stoll · **Area:** US patents / fees
@@ -3012,7 +3013,7 @@ Updates noted 10 Nov 2026: item 283 Google v DDC opinion opened (https://www.caf
 - **Primary (opened 30 Nov, full text):** https://indiankanoon.org/doc/142393849/ ; AbbVie https://indiankanoon.org/doc/26511870/ ; Allergan https://indiankanoon.org/doc/159355253/ ; Vogenx https://indiankanoon.org/doc/8401819/ ; Regeneron https://indiankanoon.org/doc/126091594/ ; Patents Act ss. 57 and 59 (Indian Kanoon)
 - **Secondary:** SpicyIP weekly review 16 to 22 Nov 2026 (Regeneron summary); bananaip note on AbbVie
 - **Weekday lens:** Mon · **Priority:** High
-- **Status:** DRAFTED 30 Nov 2026, branch draft/patent-claim-amendment-india-section-59-bms, PR #56 (open, not merged). Author Praneetha K Rasbag.
+- **Status:** PUBLISHED 30 Nov 2026, https://www.prasaip.com/patent-claim-amendment-india-section-59-bms/ (PR #56, merge 9d85c52). LinkedIn urn:li:activity:7533074819219603456. Author Praneetha K Rasbag.
 
 ### 363. InterDigital VC Holdings v TCL (Delhi HC, CS(COMM) 133/2026): suppression objection heard before pro tem security
 - **Date:** 17 Nov 2026 · **Bench:** Tejas Karia J · **Area:** SEP / pro tem security / Delhi HC Patent Suit Rules 2022, Rule 3A(vii)
