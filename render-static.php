@@ -37,6 +37,7 @@ function prasa_ip_static_map() {
         'patent-application-abandoned-india-fer-email' => 'patent-application-abandoned-india-fer-email.html',
         'duo-vs-duo-trademark-india-confusion-priority' => 'duo-vs-duo-trademark-india-confusion-priority.html',
         'patent-filing-procedure-in-india-step-by-step-guide' => 'patent-filing-procedure-in-india-step-by-step-guide.html',
+        'how-to-patent-an-idea-india' => 'how-to-patent-an-idea-india.html',
         'types-of-intellectual-property-protection' => 'types-of-intellectual-property-protection.html',
         'ip-glossary-india' => 'ip-glossary-india.html',
         'india-patent-filing-for-foreign-applicants' => 'india-patent-filing-for-foreign-applicants.html',
