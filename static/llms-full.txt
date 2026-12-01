@@ -737,7 +737,7 @@ Under PCT PPH programmes, an applicant whose claims were found novel, inventive 
 
 #### India
 
-India is not a member of the Global PPH. Its PPH arrangement with the Japan Patent Office was launched in December 2019 as a three year pilot, with limits on technology fields and annual numbers. Check with IP India whether it is still accepting requests before relying on it. For Indian national phase applications, the practical fast route is expedited examination in Form 18A. Eligible grounds include choosing India as ISA or IPEA and startup status.
+India is not a member of the Global PPH. Its PPH arrangement with the Japan Patent Office was launched in December 2019 as a three year pilot, with limits on technology fields and annual numbers. The Japan Patent Office lists the pilot as ended on 20 November 2022, so it is no longer a route to rely on. For Indian national phase applications, the practical fast route is expedited examination in Form 18A. Eligible grounds include choosing India as ISA or IPEA and startup status.
 
 #### South East Asia
 
@@ -769,7 +769,7 @@ No. In most countries the term runs from the international filing date. The PCT 
 
 #### Can a positive PCT search report speed up examination in India?
 
-Not through the Global PPH, because India is not a member, and its PPH programme with Japan is limited. Applicants who chose the Indian Patent Office as ISA or IPEA can request expedited examination in the Indian national phase.
+Not through the Global PPH, because India is not a member, and its pilot PPH programme with Japan ended in November 2022. Applicants who chose the Indian Patent Office as ISA or IPEA can request expedited examination in the Indian national phase.
 
 ### Official sources
 
