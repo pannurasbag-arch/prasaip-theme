@@ -8,6 +8,7 @@ function prasa_ip_static_map() {
         'ip-law-firm-bengaluru' => 'ip-law-firm-bengaluru.html',
         'patent-services' => 'patent-services.html',
         'trademark-services' => 'trademark-services.html',
+        'trademark-registration-bangalore' => 'trademark-registration-bangalore.html',
         'additional-ip-services' => 'additional-ip-services.html',
         'legal-business-services' => 'legal-business-services.html',
         'international-patent-support' => 'international-patent-support.html',
