@@ -9,7 +9,7 @@ Rule: before writing any item, open and verify the primary source yourself. Item
 |---|---|---|
 | 1 | open | |
 | 2 | open | |
-| 3 | open | |
+| 3 | published | PUBLISHED 2 Dec 2026, https://www.prasaip.com/epo-g1-25-description-adaptation/ (PR #64, merged 03:40 UTC). Company LinkedIn post live with both founders tagged. GSC indexing requested, IndexNow submitted. Combined with item 358. |
 | 4 | open | |
 | 5 | open | |
 | 6 | open | |
@@ -488,6 +488,7 @@ Compiled 29 September 2026. There are 34 items, newest first. Topics the blog ha
 - **Primary:** Not opened. Decision PDF as cited by Mondaq: https://link.epo.org/web/case-law-appeals/Communications/G_1_25/Decision_of_the_Enlarged_Board_of_Appeal_of_3_September_2026.pdf
 - **Secondary:** https://www.mondaq.com/unitedstates/patent/1839128/g-125-enlarged-board-of-appeal-rules-on-amendment-of-the-description ; https://forresters-ip.com/g-1-25-european-patent-office-issues-ruling-on-adaptation-of-the-description/
 - **Day:** Wed · **Priority:** High
+- **Status:** PUBLISHED 2 Dec 2026, https://www.prasaip.com/epo-g1-25-description-adaptation/ (PR #64, merged 03:40 UTC). Company LinkedIn post live with both founders tagged. GSC indexing requested, IndexNow submitted. Slug epo-g1-25-description-adaptation. Author Sanath V Madgula. Combined article for items 3 and 358. Primaries opened via fetch: G 1/25 decision (epo.org case page and PDF, link.epo.org PDF) and OJ EPO 2026, A57 (notice dated 10 Nov 2026, online 30 Nov 2026).
 
 ### 4. Alakh Pandey v John Doe (Delhi HC): limits of personality rights, plus consolidated hearings
 - **Date:** 22 August 2026. Consolidated hearings in the Vivek Oberoi, Janhvi Kapoor and Aaradhya Bachchan matters were reported to begin 30 September 2026.
@@ -2989,6 +2990,8 @@ Updates noted 10 Nov 2026: item 283 Google v DDC opinion opened (https://www.caf
 
 ### 358. EPO notice on description amendments after G 1/25 (10 Nov 2026)
 - **Primary not opened** · **Secondary:** https://www.lewissilkin.com/insights/2026/11/16/inconsistencies-in-inconsistency-the-epos-new-notice-regarding-g1-25-102o9ow · **Lens:** Wed · **Priority:** High (verify on epo.org)
+- **Primary (opened 2 Dec 2026):** https://www.epo.org/en/legal/official-journal/2026/11/a57 (OJ EPO 2026, A57)
+- **Status:** PUBLISHED 2 Dec 2026, https://www.prasaip.com/epo-g1-25-description-adaptation/ (PR #64, merged 03:40 UTC). Company LinkedIn post live with both founders tagged. GSC indexing requested, IndexNow submitted. Slug epo-g1-25-description-adaptation. Author Sanath V Madgula. Combined article for items 3 and 358. Primaries opened via fetch: G 1/25 decision (epo.org case page and PDF, link.epo.org PDF) and OJ EPO 2026, A57 (notice dated 10 Nov 2026, online 30 Nov 2026).
 
 ### 359. AG Szpunar opinion in Like Company, C-250/25 (3 Nov 2026): TDM exception and LLM training
 - **Secondary:** https://ipkitten.blogspot.com/2026/11/ag-szpunars-opinion-in-like-company-is.html · **Lens:** Fri · **Priority:** High (verify on curia)
