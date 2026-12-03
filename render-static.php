@@ -93,6 +93,7 @@ function prasa_ip_static_map() {
         'patent-claim-amendment-india-section-59-bms' => 'patent-claim-amendment-india-section-59-bms.html',
         'obviousness-prior-art-purpose-in-re-netlist' => 'obviousness-prior-art-purpose-in-re-netlist.html',
         'epo-g1-25-description-adaptation' => 'epo-g1-25-description-adaptation.html',
+        'trademark-refusal-appeal-india' => 'trademark-refusal-appeal-india.html',
         'patent-filing-report-2026-india-world' => 'patent-filing-report-2026-india-world.html',
         'iphone-duo-trademark-duolingo-surface-duo' => 'iphone-duo-trademark-duolingo-surface-duo.html',
         'gui-icon-design-registration-india' => 'gui-icon-design-registration-india.html',
