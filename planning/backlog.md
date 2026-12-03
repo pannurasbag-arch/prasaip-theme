@@ -203,7 +203,7 @@ Rule: before writing any item, open and verify the primary source yourself. Item
 | 226 | open | Seen in 30 Oct scan (IPWatchdog opinion). Low value alone. |
 | 227 | open | Seen in 30 Oct scan; NPRM not opened. Comments due 7 Dec 2026. |
 | 210 | drafted | Branch draft/2026-10-29-drug-trademark-infringement-acnestar (29 Oct 2026, Thursday lens). Judgment text read on Indian Kanoon; reviewer corrections applied. Awaiting owner approval. Scheduled run could not git push; branch built via GitHub web upload, tree verified identical. |
-| 211 | open | Primary opened by scan agent 29 Oct 2026 (Indian Kanoon). |
+| 211 | published (PUBLISHED 3 Dec 2026, https://www.prasaip.com/trademark-refusal-appeal-india/ (PR #65, merged 04:03 UTC). Company LinkedIn post live with both founders tagged. GSC indexing requested, IndexNow submitted.) | Primary opened by scan agent 29 Oct 2026 (Indian Kanoon). |
 | 212 | open | Primary opened by scan agent 29 Oct 2026 (Indian Kanoon). |
 | 213 | open | Primary opened by scan agent 29 Oct 2026 (Indian Kanoon). Parallel order (doc/142739069) not opened. |
 | 214 | open | Primary opened by scan agent 29 Oct 2026 (Indian Kanoon). Thin alone; use in a round up. |
@@ -2225,6 +2225,7 @@ Scan note 21 Oct 2026: Google search merging CAFC item reported by IPWatchdog is
 - **Why it matters:** Guidance for appeals against s. 11 refusals.
 - **Primary:** https://indiankanoon.org/doc/24528827/ (opened) · **Secondary:** https://spicyip.com/2026/10/spicyip-weekly-review-october-19-october-25.html
 - **Weekday lens:** Thu · **Priority:** High
+- **Status:** PUBLISHED 3 Dec 2026, https://www.prasaip.com/trademark-refusal-appeal-india/ (PR #65, merged 04:03 UTC). Company LinkedIn post live with both founders tagged. GSC indexing requested, IndexNow submitted. slug trademark-refusal-appeal-india, author Praneetha K Rasbag. Not pushed. Combined with item 342 and new item 365 (Ramesh Bishnoi).
 
 ### 212. MHG IP Holding Singapore v Evergreen Dealcom (Delhi HC, CS(COMM) 267/2026): summary judgment for ANANTARA
 - **Date:** 15 Oct 2026 · **Jurisdiction:** India (Delhi HC) · **Area:** Trade marks / passing off (hospitality, real estate)
@@ -2926,6 +2927,8 @@ Updates noted 10 Nov 2026: item 283 Google v DDC opinion opened (https://www.caf
 ### 342. Amala Earth v Registrar of Trade Marks
 - **Date:** 2026 · **Area:** C.A.(COMM.IPD-TM) 16/2025, Delhi HC, refusal appeal · **Primary not opened**
 - **Lens:** Thu · **Priority:** Medium
+- **Primary (opened 3 Dec 2026):** https://www.livelawbiz.com/pdf_upload/2026/11/13/amala-earth-711266.pdf (Vikas Mahajan J, 3 Nov 2026, application 6060045, Class 5)
+- **Status:** PUBLISHED 3 Dec 2026, https://www.prasaip.com/trademark-refusal-appeal-india/ (PR #65, merged 04:03 UTC). Company LinkedIn post live with both founders tagged. GSC indexing requested, IndexNow submitted.
 
 
 ## Items added 24 November 2026 scan (window 10 to 24 Nov, Tuesday US lens)
@@ -3031,3 +3034,12 @@ Updates noted 10 Nov 2026: item 283 Google v DDC opinion opened (https://www.caf
 - **Primary:** not opened. Appeal pending.
 - **Weekday lens:** Mon · **Priority:** Low (watch)
 - **Status:** open
+
+## Item added 3 December 2026 (Thursday, trade marks)
+
+### 365. Ramesh Bishnoi v Registrar of Trade Marks (Madras HC, CMA (TM) No. 13 of 2026): ELITE refusal set aside, advertisement directed
+- **Date:** 30 Oct 2026 · **Bench:** P.B. Balaji J · **Area:** trade mark refusal appeals, Section 12, Sections 48 and 49
+- **Summary:** Section 11(1) refusal at examination held premature because Section 12 not considered (para 13). User affidavit objection rejected as Sections 48 and 49 apply to licensees (para 14). Registry directed to advertise (para 16). Note tension with Exponent Energy on when Section 12 is decided.
+- **Primary (opened 3 Dec 2026):** https://www.livelawbiz.com/pdf_upload/2026/11/02/ramesh-bishnoi-709408.pdf · **Secondary:** https://www.livelawbiz.com/trademark/madras-high-court-sets-aside-rejection-of-elite-trademark-application-directs-registry-to-advertise-mark-556940
+- **Lens:** Thu · **Priority:** Medium
+- **Status:** PUBLISHED 3 Dec 2026, https://www.prasaip.com/trademark-refusal-appeal-india/ (PR #65, merged 04:03 UTC). Company LinkedIn post live with both founders tagged. GSC indexing requested, IndexNow submitted.
