@@ -94,6 +94,7 @@ function prasa_ip_static_map() {
         'obviousness-prior-art-purpose-in-re-netlist' => 'obviousness-prior-art-purpose-in-re-netlist.html',
         'epo-g1-25-description-adaptation' => 'epo-g1-25-description-adaptation.html',
         'trademark-refusal-appeal-india' => 'trademark-refusal-appeal-india.html',
+        'us-copyright-registration-fees-2027' => 'us-copyright-registration-fees-2027.html',
         'patent-filing-report-2026-india-world' => 'patent-filing-report-2026-india-world.html',
         'iphone-duo-trademark-duolingo-surface-duo' => 'iphone-duo-trademark-duolingo-surface-duo.html',
         'gui-icon-design-registration-india' => 'gui-icon-design-registration-india.html',
