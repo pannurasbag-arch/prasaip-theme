@@ -2886,6 +2886,7 @@ Updates noted 10 Nov 2026: item 283 Google v DDC opinion opened (https://www.caf
 - **Date:** 17 Nov 2026 (NewsNet Issue 1100) · **Area:** US copyright registration costs
 - **Primary (opened by scan):** https://copyright.gov/newsnet/2026/1100.html
 - **Lens:** Fri or Sat · **Priority:** Medium
+- **Status:** PUBLISHED 4 Dec 2026, https://www.prasaip.com/us-copyright-registration-fees-2027/ (PR #66, merged 03:48 UTC). Company LinkedIn post live with both founders tagged. GSC indexing requested, IndexNow submitted. Slug us-copyright-registration-fees-2027. Author Praneetha K Rasbag. Combined items 334 and 345. Final rule FR Doc. 2026-23415 (18 Nov 2026) opened 4 Dec 2026, effective 5 Jan 2027 confirmed.
 
 ### 335. Bartz v Anthropic settlement: first payments week of 23 November 2026
 - **Area:** US AI and copyright · **Secondary:** https://authorsguild.org/news/anthropic-settlement-update-check-your-claim-by-november-20/
@@ -2945,6 +2946,7 @@ Updates noted 10 Nov 2026: item 283 Google v DDC opinion opened (https://www.caf
 ### 345. US Copyright Office final fee schedule, effective 5 Jan 2027
 - **Date:** NewsNet 1100, 17 Nov 2026 · **Area:** US copyright fees · **Primary:** https://www.copyright.gov/newsnet/2026/1100.html · **Note:** effective date conflict in some reports, verify
 - **Lens:** Fri · **Priority:** Medium
+- **Status:** PUBLISHED 4 Dec 2026, https://www.prasaip.com/us-copyright-registration-fees-2027/ (PR #66, merged 03:48 UTC). Company LinkedIn post live with both founders tagged. GSC indexing requested, IndexNow submitted. Slug us-copyright-registration-fees-2027. Author Praneetha K Rasbag. Combined items 334 and 345. Final rule FR Doc. 2026-23415 (18 Nov 2026) opened 4 Dec 2026, effective 5 Jan 2027 confirmed.
 
 ### 346. SCOTUS denies two s.101 petitions (Innovaport v Target, No. 26-322; Oasis Tooling v Siemens, No. 26-504)
 - **Date:** 16 Nov 2026 · **Primary:** https://www.supremecourt.gov/orders/courtorders/111626zor_cb7d.pdf
