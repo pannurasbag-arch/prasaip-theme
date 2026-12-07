@@ -18,14 +18,14 @@ Rule: before writing any item, open and verify the primary source yourself. Item
 | 9 | open | |
 | 10 | open | |
 | 11 | open | |
-| 12 | open | |
+| 12 | published | PUBLISHED 7 Dec 2026. PR #67 merged 15:12 UTC (merge 6a29a7d). Live at https://www.prasaip.com/pro-tem-security-sep-suits-india/. Combined article on items 12, 19, 276 and 363. GSC indexing requested, IndexNow submitted, company LinkedIn post urn:li:share:7535724480602464257. Hostinger cache purge skipped (hPanel signed out). Update after the 10 Dec 2026 TCL hearing. |
 | 13 | open | |
 | 14 | open | Update 30 Sep 2026: Third Circuit affirmed (reported 29 Sep 2026), opinion under seal. See item 36. |
 | 15 | open | |
 | 16 | open | |
 | 17 | open | |
 | 18 | open | |
-| 19 | open | |
+| 19 | published | PUBLISHED 7 Dec 2026. PR #67 merged 15:12 UTC (merge 6a29a7d). Live at https://www.prasaip.com/pro-tem-security-sep-suits-india/. Combined article on items 12, 19, 276 and 363. GSC indexing requested, IndexNow submitted, company LinkedIn post urn:li:share:7535724480602464257. Hostinger cache purge skipped (hPanel signed out). Update after the 10 Dec 2026 TCL hearing. |
 | 20 | open | |
 | 21 | open | |
 | 22 | open | |
@@ -2584,6 +2584,7 @@ These were seen only in digests and have not been verified yet.
 - **Date:** orders 13, 14, 28 Oct 2026 · **Jurisdiction:** India (Delhi HC, Tejas Karia J) · **Area:** SEP / FRAND / pro tem security
 - **Summary:** Pro tem applications pending. TCL relies on a Shenzhen rate setting suit. Hearings 17 Nov (InterDigital v TCL), 25 Nov (Malikie v Oppo), 26 Nov (Panoptis v Oppo). Related: Navigate v Nothing (CS(COMM) 792/2026).
 - **Primary:** https://indiankanoon.org/doc/29762677/ ; https://indiankanoon.org/doc/10936116/ ; https://indiankanoon.org/doc/70518657/ · **Weekday lens:** Mon · **Priority:** High (write after rulings)
+- **Status:** PUBLISHED 7 Dec 2026. PR #67 merged 15:12 UTC (merge 6a29a7d). Live at https://www.prasaip.com/pro-tem-security-sep-suits-india/. Combined article on items 12, 19, 276 and 363. GSC indexing requested, IndexNow submitted, company LinkedIn post urn:li:share:7535724480602464257. Hostinger cache purge skipped (hPanel signed out). Update after the 10 Dec 2026 TCL hearing.
 
 ### 277. Orion Engineered Carbons v Patent Office: wrong form in post grant opposition corrected
 - **Date:** 16 Oct 2026 · **Jurisdiction:** India (Delhi HC, Vikas Mahajan J) · **Area:** Post grant opposition procedure
@@ -2886,6 +2887,7 @@ Updates noted 10 Nov 2026: item 283 Google v DDC opinion opened (https://www.caf
 - **Date:** 17 Nov 2026 (NewsNet Issue 1100) · **Area:** US copyright registration costs
 - **Primary (opened by scan):** https://copyright.gov/newsnet/2026/1100.html
 - **Lens:** Fri or Sat · **Priority:** Medium
+- **Status:** PUBLISHED 4 Dec 2026, https://www.prasaip.com/us-copyright-registration-fees-2027/ (PR #66, merged 03:48 UTC). Company LinkedIn post live with both founders tagged. GSC indexing requested, IndexNow submitted. Slug us-copyright-registration-fees-2027. Author Praneetha K Rasbag. Combined items 334 and 345. Final rule FR Doc. 2026-23415 (18 Nov 2026) opened 4 Dec 2026, effective 5 Jan 2027 confirmed.
 
 ### 335. Bartz v Anthropic settlement: first payments week of 23 November 2026
 - **Area:** US AI and copyright · **Secondary:** https://authorsguild.org/news/anthropic-settlement-update-check-your-claim-by-november-20/
@@ -2945,6 +2947,7 @@ Updates noted 10 Nov 2026: item 283 Google v DDC opinion opened (https://www.caf
 ### 345. US Copyright Office final fee schedule, effective 5 Jan 2027
 - **Date:** NewsNet 1100, 17 Nov 2026 · **Area:** US copyright fees · **Primary:** https://www.copyright.gov/newsnet/2026/1100.html · **Note:** effective date conflict in some reports, verify
 - **Lens:** Fri · **Priority:** Medium
+- **Status:** PUBLISHED 4 Dec 2026, https://www.prasaip.com/us-copyright-registration-fees-2027/ (PR #66, merged 03:48 UTC). Company LinkedIn post live with both founders tagged. GSC indexing requested, IndexNow submitted. Slug us-copyright-registration-fees-2027. Author Praneetha K Rasbag. Combined items 334 and 345. Final rule FR Doc. 2026-23415 (18 Nov 2026) opened 4 Dec 2026, effective 5 Jan 2027 confirmed.
 
 ### 346. SCOTUS denies two s.101 petitions (Innovaport v Target, No. 26-322; Oasis Tooling v Siemens, No. 26-504)
 - **Date:** 16 Nov 2026 · **Primary:** https://www.supremecourt.gov/orders/courtorders/111626zor_cb7d.pdf
@@ -3026,7 +3029,7 @@ Updates noted 10 Nov 2026: item 283 Google v DDC opinion opened (https://www.caf
 - **Summary:** TCL objected that five refused foreign counterparts (one EP, four CN) and 12 abandoned CN applications were not disclosed in the plaint. Court decided to hear the plaintiffs on suppression first (para 7). Listed 10 Dec 2026. No finding yet. Update to item 276.
 - **Primary (opened):** https://indiankanoon.org/doc/101974620/
 - **Weekday lens:** Mon · **Priority:** Medium (watch; write after the 10 Dec ruling)
-- **Status:** open
+- **Status:** open. The 17 Nov 2026 order is covered in the published article https://www.prasaip.com/pro-tem-security-sep-suits-india/ (PR #67, 7 Dec 2026). Update that article after the 10 Dec hearing.
 
 ### 364. Vertex appeal against refusal of a cystic fibrosis drug application (Delhi HC)
 - **Date:** reported week of 16 Nov 2026 · **Area:** Pharma patents / refusal appeal
