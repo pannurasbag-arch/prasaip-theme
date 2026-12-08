@@ -96,6 +96,7 @@ function prasa_ip_static_map() {
         'trademark-refusal-appeal-india' => 'trademark-refusal-appeal-india.html',
         'us-copyright-registration-fees-2027' => 'us-copyright-registration-fees-2027.html',
         'pro-tem-security-sep-suits-india' => 'pro-tem-security-sep-suits-india.html',
+        'skinny-label-induced-infringement-hikma-v-amarin' => 'skinny-label-induced-infringement-hikma-v-amarin.html',
         'patent-filing-report-2026-india-world' => 'patent-filing-report-2026-india-world.html',
         'iphone-duo-trademark-duolingo-surface-duo' => 'iphone-duo-trademark-duolingo-surface-duo.html',
         'gui-icon-design-registration-india' => 'gui-icon-design-registration-india.html',
