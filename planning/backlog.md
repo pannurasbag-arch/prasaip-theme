@@ -21,7 +21,7 @@ Rule: before writing any item, open and verify the primary source yourself. Item
 | 12 | published | PUBLISHED 7 Dec 2026. PR #67 merged 15:12 UTC (merge 6a29a7d). Live at https://www.prasaip.com/pro-tem-security-sep-suits-india/. Combined article on items 12, 19, 276 and 363. GSC indexing requested, IndexNow submitted, company LinkedIn post urn:li:share:7535724480602464257. Hostinger cache purge skipped (hPanel signed out). Update after the 10 Dec 2026 TCL hearing. |
 | 13 | open | |
 | 14 | open | Update 30 Sep 2026: Third Circuit affirmed (reported 29 Sep 2026), opinion under seal. See item 36. |
-| 15 | open | |
+| 15 | published | PUBLISHED 8 Dec 2026. PR #68 merged 09:35 UTC (merge ca56e0c). Live at https://www.prasaip.com/skinny-label-induced-infringement-hikma-v-amarin/. GSC indexing requested, IndexNow submitted, company LinkedIn post urn:li:share:7536043059944448001. Hostinger cache purge skipped (hPanel signed out). Not verified after the 15 July 2026 remand to D. Del. |
 | 16 | open | |
 | 17 | open | |
 | 18 | open | |
@@ -615,6 +615,7 @@ Compiled 29 September 2026. There are 34 items, newest first. Topics the blog ha
 - **Primary:** Not opened (opinion text on LII: https://www.law.cornell.edu/supremecourt/text/24-889)
 - **Secondary:** https://www.aipla.org/detail/news/2026/06/04/supreme-court-issues-unanimous-decision-in-hikma-pharmaceuticals-usa-inc.-v.-amarin-pharma--inc ; https://www.wilmerhale.com/en/insights/client-alerts/20260610-supreme-court-clarifies-pleading-standard-for-induced-infringement-in-hikma-v-amarin
 - **Day:** Tue · **Priority:** High
+- **Status:** PUBLISHED 8 Dec 2026. PR #68 merged 09:35 UTC (merge ca56e0c). Live at https://www.prasaip.com/skinny-label-induced-infringement-hikma-v-amarin/. GSC indexing requested, IndexNow submitted, company LinkedIn post urn:li:share:7536043059944448001. Hostinger cache purge skipped (hPanel signed out). Not verified after the 15 July 2026 remand to D. Del.
 
 ### 16. EPO referral G 1/26 (from T 873/24)
 - **Date:** 3 June 2026
