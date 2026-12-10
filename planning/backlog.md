@@ -105,7 +105,7 @@ Rule: before writing any item, open and verify the primary source yourself. Item
 | 96 | open |  |
 | 97 | open | Primary notice opened 12 Oct 2026. |
 | 98 | open |  |
-| 99 | open |  |
+| 99 | published | PUBLISHED 10 Dec 2026. PR #71 merged 04:13 UTC (merge 89f296d). Live at https://www.prasaip.com/china-trademark-law-2027-changes/. GSC indexing requested, IndexNow submitted, company LinkedIn post made. Hostinger cache purge skipped (hPanel signed out). No JPG share image yet (og:image is the WebP). |
 | 100 | open |  |
 | 101 | open |  |
 | 121 | open |  |
