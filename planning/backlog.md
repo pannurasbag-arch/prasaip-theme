@@ -32,7 +32,7 @@ Rule: before writing any item, open and verify the primary source yourself. Item
 | 23 | open | |
 | 24 | open | |
 | 25 | open | |
-| 26 | open | |
+| 26 | published | PUBLISHED 10 Dec 2026. PR #70 merged 02:22 UTC (merge c294106). Live at https://www.prasaip.com/ai-patent-uk-emotional-perception-inventive-step/ (article covers items 26 and 124). GSC indexing requested, IndexNow submitted, company LinkedIn post made. Hostinger cache purge skipped (hPanel signed out). Appeal status of BL O/0894/26 to recheck. |
 | 27 | open | |
 | 28 | open | |
 | 29 | open | |
@@ -111,7 +111,7 @@ Rule: before writing any item, open and verify the primary source yourself. Item
 | 121 | open |  |
 | 122 | open |  |
 | 123 | published | https://www.prasaip.com/upc-pmac-frand-guidelines/ (14 Oct 2026, merge 69982fa). LinkedIn: https://www.linkedin.com/feed/update/urn:li:share:7515983069745541121/ . Hostinger cache cleared for .com and .in. Article, Knowledge Centre first card, JPG and WebP 200 on .com and .in, one canonical to .com, index,follow. Post Inspector preview image and title: pass. Both mentions link to profiles. GSC indexing requested, Bing submitted. |
-| 124 | open |  |
+| 124 | published | PUBLISHED 10 Dec 2026. PR #70 merged 02:22 UTC (merge c294106). Live at https://www.prasaip.com/ai-patent-uk-emotional-perception-inventive-step/ (article covers items 26 and 124). GSC indexing requested, IndexNow submitted, company LinkedIn post made. Hostinger cache purge skipped (hPanel signed out). Appeal status of BL O/0894/26 to recheck. |
 | 125 | open |  |
 | 126 | open |  |
 | 127 | published | Covered in https://www.prasaip.com/gui-icon-design-registration-india/ (16 Oct 2026). |
