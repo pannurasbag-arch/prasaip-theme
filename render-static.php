@@ -98,6 +98,7 @@ function prasa_ip_static_map() {
         'pro-tem-security-sep-suits-india' => 'pro-tem-security-sep-suits-india.html',
         'skinny-label-induced-infringement-hikma-v-amarin' => 'skinny-label-induced-infringement-hikma-v-amarin.html',
         'prasa-ip-llc-united-states' => 'prasa-ip-llc-united-states.html',
+        'ai-patent-uk-emotional-perception-inventive-step' => 'ai-patent-uk-emotional-perception-inventive-step.html',
         'patent-filing-report-2026-india-world' => 'patent-filing-report-2026-india-world.html',
         'iphone-duo-trademark-duolingo-surface-duo' => 'iphone-duo-trademark-duolingo-surface-duo.html',
         'gui-icon-design-registration-india' => 'gui-icon-design-registration-india.html',
