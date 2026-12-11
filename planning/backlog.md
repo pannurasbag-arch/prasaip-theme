@@ -28,10 +28,10 @@ Rule: before writing any item, open and verify the primary source yourself. Item
 | 19 | published | PUBLISHED 7 Dec 2026. PR #67 merged 15:12 UTC (merge 6a29a7d). Live at https://www.prasaip.com/pro-tem-security-sep-suits-india/. Combined article on items 12, 19, 276 and 363. GSC indexing requested, IndexNow submitted, company LinkedIn post urn:li:share:7535724480602464257. Hostinger cache purge skipped (hPanel signed out). Update after the 10 Dec 2026 TCL hearing. |
 | 20 | open | |
 | 21 | open | |
-| 22 | open | |
+| 22 | published | PUBLISHED 11 Dec 2026. PR #72 merged. Live at https://www.prasaip.com/ai-author-copyright-india-dabus/ (article on the DABUS Registrar order covers items 22 and 25). |
 | 23 | open | |
 | 24 | open | |
-| 25 | open | |
+| 25 | published | PUBLISHED 11 Dec 2026. PR #72 merged. Live at https://www.prasaip.com/ai-author-copyright-india-dabus/ (article on the DABUS Registrar order covers items 22 and 25). |
 | 26 | published | PUBLISHED 10 Dec 2026. PR #70 merged 02:22 UTC (merge c294106). Live at https://www.prasaip.com/ai-patent-uk-emotional-perception-inventive-step/ (article covers items 26 and 124). GSC indexing requested, IndexNow submitted, company LinkedIn post made. Hostinger cache purge skipped (hPanel signed out). Appeal status of BL O/0894/26 to recheck. |
 | 27 | open | |
 | 28 | open | |
