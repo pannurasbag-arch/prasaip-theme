@@ -100,6 +100,7 @@ function prasa_ip_static_map() {
         'prasa-ip-llc-united-states' => 'prasa-ip-llc-united-states.html',
         'ai-patent-uk-emotional-perception-inventive-step' => 'ai-patent-uk-emotional-perception-inventive-step.html',
         'china-trademark-law-2027-changes' => 'china-trademark-law-2027-changes.html',
+        'ai-author-copyright-india-dabus' => 'ai-author-copyright-india-dabus.html',
         'patent-filing-report-2026-india-world' => 'patent-filing-report-2026-india-world.html',
         'iphone-duo-trademark-duolingo-surface-duo' => 'iphone-duo-trademark-duolingo-surface-duo.html',
         'gui-icon-design-registration-india' => 'gui-icon-design-registration-india.html',
