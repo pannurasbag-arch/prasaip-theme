@@ -13,7 +13,7 @@ Rule: before writing any item, open and verify the primary source yourself. Item
 | 4 | open | |
 | 5 | open | |
 | 6 | open | |
-| 7 | open | |
+| 7 | published | PUBLISHED 12 Dec 2026. PR #73 merged. Live at https://www.prasaip.com/plant-variety-protection-india/ (explainer built on the Kavitha Kuruganti v PepsiCo item). |
 | 8 | open | |
 | 9 | open | |
 | 10 | open | |
