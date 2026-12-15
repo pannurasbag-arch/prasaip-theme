@@ -12,7 +12,7 @@ Rule: before writing any item, open and verify the primary source yourself. Item
 | 3 | published | PUBLISHED 2 Dec 2026, https://www.prasaip.com/epo-g1-25-description-adaptation/ (PR #64, merged 03:40 UTC). Company LinkedIn post live with both founders tagged. GSC indexing requested, IndexNow submitted. Combined with item 358. |
 | 4 | open | |
 | 5 | open | |
-| 6 | open | |
+| 6 | published | PUBLISHED 15 Dec 2026. PR #74 merged. Live at https://www.prasaip.com/section-3m-mental-act-patents-india/ |
 | 7 | published | PUBLISHED 12 Dec 2026. PR #73 merged. Live at https://www.prasaip.com/plant-variety-protection-india/ (explainer built on the Kavitha Kuruganti v PepsiCo item). |
 | 8 | open | |
 | 9 | open | |
