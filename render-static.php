@@ -104,6 +104,7 @@ function prasa_ip_static_map() {
         'plant-variety-protection-india' => 'plant-variety-protection-india.html',
         'section-3m-mental-act-patents-india' => 'section-3m-mental-act-patents-india.html',
         'contributory-copyright-infringement-cox-v-sony' => 'contributory-copyright-infringement-cox-v-sony.html',
+        'epo-g1-26-claim-interpretation-added-matter' => 'epo-g1-26-claim-interpretation-added-matter.html',
         'patent-filing-report-2026-india-world' => 'patent-filing-report-2026-india-world.html',
         'iphone-duo-trademark-duolingo-surface-duo' => 'iphone-duo-trademark-duolingo-surface-duo.html',
         'gui-icon-design-registration-india' => 'gui-icon-design-registration-india.html',
