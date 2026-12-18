@@ -14,7 +14,7 @@ Rule: before writing any item, open and verify the primary source yourself. Item
 | 5 | open | |
 | 6 | published | PUBLISHED 15 Dec 2026. PR #74 merged. Live at https://www.prasaip.com/section-3m-mental-act-patents-india/ |
 | 7 | published | PUBLISHED 12 Dec 2026. PR #73 merged. Live at https://www.prasaip.com/plant-variety-protection-india/ (explainer built on the Kavitha Kuruganti v PepsiCo item). |
-| 8 | open | |
+| 8 | published | PUBLISHED 18 Dec 2026. PR #78 merged 03:51 UTC (merge a0a2c34). Live at https://www.prasaip.com/ai-training-copyright-india-ani-v-openai/ (byline Praneetha K Rasbag). Live checks pass (title, canonical, index,follow, JSON-LD, images 200, Knowledge Centre card, sitemap, no horizontal scroll at 375 px). Hostinger cache purged for .com and .in. IndexNow submitted, GSC indexing requested, Bing URL submitted. Company LinkedIn post urn:li:activity:7539567600578613248 with both mentions. |
 | 9 | open | |
 | 10 | open | |
 | 11 | open | |
