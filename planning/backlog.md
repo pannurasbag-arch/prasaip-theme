@@ -29,7 +29,7 @@ Rule: before writing any item, open and verify the primary source yourself. Item
 | 20 | open | |
 | 21 | published | PUBLISHED 15 Dec 2026. PR #75 merged. Live at https://www.prasaip.com/contributory-copyright-infringement-cox-v-sony/ |
 | 22 | published | PUBLISHED 11 Dec 2026. PR #72 merged. Live at https://www.prasaip.com/ai-author-copyright-india-dabus/ (article on the DABUS Registrar order covers items 22 and 25). |
-| 23 | open | |
+| 23 | published | PUBLISHED 19 Dec 2026. PR #79 merged 04:14 UTC (merge 11fb9e7). Live at https://www.prasaip.com/riyadh-design-law-treaty-design-filing/ (byline Praneetha K Rasbag). Live checks pass (title, canonical, index,follow, JSON-LD, images 200, Knowledge Centre card, sitemap, no horizontal scroll at 375 px). Hostinger cache purged for .com and .in. IndexNow submitted, GSC indexing requested, Bing URL submitted. Company LinkedIn post urn:li:activity:7539907531641466880 with both mentions. |
 | 24 | open | |
 | 25 | published | PUBLISHED 11 Dec 2026. PR #72 merged. Live at https://www.prasaip.com/ai-author-copyright-india-dabus/ (article on the DABUS Registrar order covers items 22 and 25). |
 | 26 | published | PUBLISHED 10 Dec 2026. PR #70 merged 02:22 UTC (merge c294106). Live at https://www.prasaip.com/ai-patent-uk-emotional-perception-inventive-step/ (article covers items 26 and 124). GSC indexing requested, IndexNow submitted, company LinkedIn post made. Hostinger cache purge skipped (hPanel signed out). Appeal status of BL O/0894/26 to recheck. |
