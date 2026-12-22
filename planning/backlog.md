@@ -8,7 +8,7 @@ Rule: before writing any item, open and verify the primary source yourself. Item
 | # | Status | Notes |
 |---|---|---|
 | 1 | published | PUBLISHED 17 Dec 2026. PR #77 merged 06:00 UTC (merge 8bae338). Live at https://www.prasaip.com/trademark-parody-free-speech-ikea/. Live checks pass (title, canonical, index,follow, JSON-LD, images 200, Knowledge Centre card first, sitemap, no horizontal scroll at 375 px). Hostinger cache purged for .com and .in. IndexNow submitted, GSC indexing requested, Bing URL submitted. Company LinkedIn post urn:li:activity:7539208995144761344 with both mentions. |
-| 2 | open | |
+| 2 | published | PUBLISHED 22 Dec 2026. PR #81 merged 03:33 UTC (09:03 IST, merge 6561bd6). Live at https://www.prasaip.com/pharma-biotech-patent-guidelines-india/ (byline Praneetha K Rasbag). Live checks pass (title, canonical, index,follow, JSON-LD, images 200, Knowledge Centre card, sitemap, no horizontal scroll at 375 px). Hostinger cache purged for .com and .in. IndexNow submitted, GSC indexing requested, Bing URL submitted. Company LinkedIn post urn:li:share:7540993773783330816 with both mentions. Item 159 covers the same drafts (re-notification); left unchanged. |
 | 3 | published | PUBLISHED 2 Dec 2026, https://www.prasaip.com/epo-g1-25-description-adaptation/ (PR #64, merged 03:40 UTC). Company LinkedIn post live with both founders tagged. GSC indexing requested, IndexNow submitted. Combined with item 358. |
 | 4 | open | |
 | 5 | open | |
