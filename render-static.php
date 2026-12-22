@@ -109,6 +109,7 @@ function prasa_ip_static_map() {
         'trademark-parody-free-speech-ikea' => 'trademark-parody-free-speech-ikea.html',
         'ai-training-copyright-india-ani-v-openai' => 'ai-training-copyright-india-ani-v-openai.html',
         'riyadh-design-law-treaty-design-filing' => 'riyadh-design-law-treaty-design-filing.html',
+        'pharma-biotech-patent-guidelines-india' => 'pharma-biotech-patent-guidelines-india.html',
         'patent-filing-report-2026-india-world' => 'patent-filing-report-2026-india-world.html',
         'iphone-duo-trademark-duolingo-surface-duo' => 'iphone-duo-trademark-duolingo-surface-duo.html',
         'gui-icon-design-registration-india' => 'gui-icon-design-registration-india.html',
