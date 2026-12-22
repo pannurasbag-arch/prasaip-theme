@@ -97,7 +97,7 @@ Rule: before writing any item, open and verify the primary source yourself. Item
 | 88 | open | Primary not found 12 Oct 2026. Verify the SC order before drafting. |
 | 89 | open | Primary opened 12 Oct 2026. |
 | 90 | open | Primary opened 12 Oct 2026. Order dated 8 Sep 2026. |
-| 91 | open |  |
+| 91 | published | PUBLISHED 22 Dec 2026. PR #82 merged 04:55 UTC (10:25 IST, merge b68d4d7). Live at https://www.prasaip.com/us-double-patenting-ex-parte-baurin/ (byline Sanath V Madgula). Live checks pass (title, canonical, index,follow, JSON-LD, images 200, Knowledge Centre card first with the pharma card kept, sitemap has both, no horizontal scroll at 375 px). Hostinger cache purged for .com and .in. IndexNow submitted, GSC indexing requested, Bing URL submitted. Company LinkedIn post urn:li:share:7541004735097667584 with both mentions. |
 | 92 | open |  |
 | 93 | open |  |
 | 94 | open |  |
