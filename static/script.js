@@ -22,7 +22,8 @@ if(pageName!=='index'){
     'additional-ip-services':'Copyright, industrial design, geographical indication, semiconductor layout-design and trade-secret services',
     'legal-business-services':'Legal advisory, immigration, incorporation, incubation and intellectual-property training services'
   };
-  const graph=[{
+  const hasBreadcrumbSchema=[...document.querySelectorAll('script[type="application/ld+json"]')].some(script=>/"@type"\s*:\s*"BreadcrumbList"/.test(script.textContent));
+  const graph=hasBreadcrumbSchema?[]:[{
     '@type':'BreadcrumbList','itemListElement':[
       {'@type':'ListItem','position':1,'name':'Home','item':'https://www.prasaip.com/'},
       {'@type':'ListItem','position':2,'name':h1||document.title,'item':document.querySelector('link[rel="canonical"]')?.href||location.href}
@@ -30,7 +31,7 @@ if(pageName!=='index'){
   }];
   const hasServiceSchema=[...document.querySelectorAll('script[type="application/ld+json"]')].some(script=>/"@type"\s*:\s*"Service"/.test(script.textContent));
   if(serviceMap[pageName]&&!hasServiceSchema) graph.push({'@type':'Service','name':serviceMap[pageName],'description':description,'url':document.querySelector('link[rel="canonical"]')?.href||location.href,'provider':{'@type':'LegalService','name':'PRASA IP','url':'https://www.prasaip.com/','telephone':'+91-9113214395'},'areaServed':['India','United States','Europe','International']});
-  const structured=document.createElement('script');structured.type='application/ld+json';structured.textContent=JSON.stringify({'@context':'https://schema.org','@graph':graph});document.head.appendChild(structured);
+  if(graph.length){const structured=document.createElement('script');structured.type='application/ld+json';structured.textContent=JSON.stringify({'@context':'https://schema.org','@graph':graph});document.head.appendChild(structured);}
 }
 
 // Measure contact intent without treating a click as a completed enquiry.
