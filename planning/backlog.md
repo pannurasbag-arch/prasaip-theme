@@ -279,7 +279,7 @@ Rule: before writing any item, open and verify the primary source yourself. Item
 | 289 | open | Added 10 Nov 2026 scan. Primary not opened. Parties not identified. |
 | 290 | open | Added 10 Nov 2026 scan. Primary not opened. |
 | 291 | open | Added 10 Nov 2026 scan. Evergreen candidate. USPTO bulletin not opened. |
-| 292 | open | Added 11 Nov 2026 scan. Primary not found (UPC site errors). Secondary opened. |
+| 292 | published | PUBLISHED 23 Dec 2026. PR #84 merged 05:16 UTC (10:46 IST, merge bbec676). Live at https://www.prasaip.com/upc-frand-defence-ericsson-v-asus/ (byline Sanath V Madgula). Live checks pass (title, canonical, index,follow, JSON-LD, images 200, Knowledge Centre card, sitemap, no horizontal scroll at 375 px). Hostinger cache purged for .com and .in. IndexNow submitted, GSC indexing requested, Bing URL submitted. Company LinkedIn post urn:li:activity:7541372971655847936 with both mentions. |
 | 293 | open | Added 11 Nov 2026 scan. Primary not opened. |
 | 294 | open | Added 11 Nov 2026 scan. Primary opened. |
 | 295 | open | Added 11 Nov 2026 scan. Primary not opened. Not FRAND. |
