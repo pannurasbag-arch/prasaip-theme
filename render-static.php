@@ -112,6 +112,7 @@ function prasa_ip_static_map() {
         'pharma-biotech-patent-guidelines-india' => 'pharma-biotech-patent-guidelines-india.html',
         'us-double-patenting-ex-parte-baurin' => 'us-double-patenting-ex-parte-baurin.html',
         'upc-frand-defence-ericsson-v-asus' => 'upc-frand-defence-ericsson-v-asus.html',
+        'trademark-strength-riseandshine-v-pepsico' => 'trademark-strength-riseandshine-v-pepsico.html',
         'patent-filing-report-2026-india-world' => 'patent-filing-report-2026-india-world.html',
         'iphone-duo-trademark-duolingo-surface-duo' => 'iphone-duo-trademark-duolingo-surface-duo.html',
         'gui-icon-design-registration-india' => 'gui-icon-design-registration-india.html',
