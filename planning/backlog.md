@@ -36,7 +36,7 @@ Rule: before writing any item, open and verify the primary source yourself. Item
 | 27 | open | |
 | 28 | open | |
 | 29 | open | |
-| 30 | open | |
+| 30 | published | PUBLISHED 25 Dec 2026. PR #90 merged 07:04 UTC (12:34 IST, merge 859e3b8). Live at https://www.prasaip.com/copyright-product-design-cjeu-mio-konektra/ (byline Praneetha K Rasbag). Live checks pass (title, canonical, index,follow, JSON-LD, one BreadcrumbList, images 200, Knowledge Centre card, sitemap incl. industrial-design-registration-in-india, no horizontal scroll at 375 px). Hostinger cache purged for .com and .in. IndexNow submitted (article, /knowledge-centre/, /industrial-design-registration-in-india/), GSC indexing requested. Bing skipped (signed out). Company LinkedIn post urn:li:activity:7542129875042881536 with both mentions. |
 | 31 | open | |
 | 32 | open | |
 | 33 | open | |
