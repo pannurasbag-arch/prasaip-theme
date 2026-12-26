@@ -3047,3 +3047,12 @@ Updates noted 10 Nov 2026: item 283 Google v DDC opinion opened (https://www.caf
 - **Primary (opened 3 Dec 2026):** https://www.livelawbiz.com/pdf_upload/2026/11/02/ramesh-bishnoi-709408.pdf · **Secondary:** https://www.livelawbiz.com/trademark/madras-high-court-sets-aside-rejection-of-elite-trademark-application-directs-registry-to-advertise-mark-556940
 - **Lens:** Thu · **Priority:** Medium
 - **Status:** PUBLISHED 3 Dec 2026, https://www.prasaip.com/trademark-refusal-appeal-india/ (PR #65, merged 04:03 UTC). Company LinkedIn post live with both founders tagged. GSC indexing requested, IndexNow submitted.
+
+## Item added 26 December 2026 (Saturday, general knowledge explainer)
+
+### 366. Types of patent applications in India: ordinary, convention, PCT national phase, divisional and patent of addition (Saturday explainer)
+- **Date:** 26 Dec 2026 · **Jurisdiction:** India, with US and EPO comparison · **Area:** Patent filing routes (Patents Act ss.7, 9, 16, 54 to 56, 135; rule 20; Syngenta v Controller, Delhi HC DB, 13 Oct 2023)
+- **Why:** Search Console "ordinary patent" at position 8.6 (25 impressions, 26 Nov to 23 Dec 2026) on the filing procedure page. No existing page explains the five routes or the patent of addition.
+- **Primary (opened via WebFetch summaries, 26 Dec 2026):** ipindia.gov.in sections 7, 9, 16, 54, 55, 56, 135 and rule 20; Indian Kanoon copy of Syngenta (doc 195692430); law.cornell.edu 35 U.S.C. 119, 120, 121; eCFR 37 CFR 1.495; epo.org Art 76, Art 87, Rule 36 and the European phase entry page.
+- **Lens:** Sat · **Priority:** Medium
+- **Status:** PUBLISHED 26 Dec 2026, https://www.prasaip.com/types-of-patent-applications-india/ (PR #92, merged 05:41 UTC, merge 4eb4c7f). Byline Sanath V Madgula. Company LinkedIn urn:li:share:7542466084503896064 with both founders tagged. Hostinger cache purged (both domains), GSC indexing requested, Bing URL submitted, IndexNow submitted.
