@@ -114,6 +114,7 @@ function prasa_ip_static_map() {
         'upc-frand-defence-ericsson-v-asus' => 'upc-frand-defence-ericsson-v-asus.html',
         'trademark-strength-riseandshine-v-pepsico' => 'trademark-strength-riseandshine-v-pepsico.html',
         'copyright-product-design-cjeu-mio-konektra' => 'copyright-product-design-cjeu-mio-konektra.html',
+        'types-of-patent-applications-india' => 'types-of-patent-applications-india.html',
         'patent-filing-report-2026-india-world' => 'patent-filing-report-2026-india-world.html',
         'iphone-duo-trademark-duolingo-surface-duo' => 'iphone-duo-trademark-duolingo-surface-duo.html',
         'gui-icon-design-registration-india' => 'gui-icon-design-registration-india.html',
