@@ -116,6 +116,7 @@ function prasa_ip_static_map() {
         'copyright-product-design-cjeu-mio-konektra' => 'copyright-product-design-cjeu-mio-konektra.html',
         'types-of-patent-applications-india' => 'types-of-patent-applications-india.html',
         'bolar-exemption-india-api-exports' => 'bolar-exemption-india-api-exports.html',
+        'us-software-patent-eligibility-kove-v-aws' => 'us-software-patent-eligibility-kove-v-aws.html',
         'patent-filing-report-2026-india-world' => 'patent-filing-report-2026-india-world.html',
         'iphone-duo-trademark-duolingo-surface-duo' => 'iphone-duo-trademark-duolingo-surface-duo.html',
         'gui-icon-design-registration-india' => 'gui-icon-design-registration-india.html',
