@@ -314,6 +314,9 @@ Rule: before writing any item, open and verify the primary source yourself. Item
 | 324 | open | Added 17 Nov 2026 scan. Complaints only. No case numbers. |
 | 325 | open | Added 17 Nov 2026 scan. Digest only. |
 | 326 | published https://www.prasaip.com/nutella-jar-shape-trademark-infringement-india/ (18 Nov 2026) | OWNER REQUEST 17 Nov 2026: Adity Kumari blog "Beyond the label", Nutella jar case. Takes the 18 Nov slot. Judgment PDF opened. PR #34. LinkedIn urn:li:share:7528663033628221440 (Adity Kumari tagged). |
+| 367 | published (PR #97) | PUBLISHED 29 Dec 2026, https://www.prasaip.com/us-software-patent-eligibility-kove-v-aws/ (PR #97, merged 06:54 UTC / 12:24 IST, merge 2487d90). Byline Sanath V Madgula. Opinion PDF read via WebFetch extracts only. |
+| 368 | open | Added 29 Dec 2026. Secondary only (IPWatchdog 22 Dec 2026). |
+| 369 | open | Added 29 Dec 2026. Update for /ipr-discretionary-denial-settled-expectations/. Secondary only. |
 
 # PRASA IP: Verified Theme Backlog (Oct 2025 to 29 Sep 2026)
 
@@ -3062,3 +3065,17 @@ Updates noted 10 Nov 2026: item 283 Google v DDC opinion opened (https://www.caf
 ### 17 (update). Novartis AG v Venkata Narayana Active Ingredients, C.S. No. 282 of 2018, 2026:MHC:1874 (Madras HC, Senthilkumar Ramamoorthy J, reserved 25 Feb 2026, pronounced 3 Jun 2026)
 - **Verified 28 Dec 2026 (WebFetch extracts of the LiveLaw hosted PDF):** expiry 9 Dec 2019 from PCT filing date (paras 29 to 31); estoppel from 2015 undertaking and decree in C.S. No. 329 of 2015 (32 to 35); s.3(d) fails (36); s.8 fails (37 to 46); s.107A regulatory approval provision (62), two prerequisites (63), onus on defendant, Bayer not followed (68), evidence failures (69 to 79), four evidence categories (80), s.159(1) rules recommended (82), quantity non determinative (83), accounts of profits (84), costs on actual basis (86). Comparison: 35 U.S.C. 271(e)(1); UK PA 1977 s.60(5)(i) and (6D) to (6G), MoPP 60.24; EU medicines Directive (OJ 3 Dec 2026), Article 87 in PE-CONS 66/26.
 - **Status:** PUBLISHED 28 Dec 2026, https://www.prasaip.com/bolar-exemption-india-api-exports/ (PR #95, merged 13:05 UTC / 18:35 IST, merge 39d832b). Byline Praneetha K Rasbag. Company LinkedIn urn:li:activity:7543366309921812480 with both founders tagged. Hostinger cache purged (both domains), IndexNow submitted, Bing URL submitted; GSC Request indexing did not complete (button failed twice), retry by hand. Appeal status not found.
+
+## Items added 29 December 2026 (Tuesday, US lens)
+
+### 367. Kove IO, Inc. v Amazon Web Services, Inc. (Fed. Cir. No. 2024-2350), precedential: distributed storage claims abstract at Alice step one, $525M award vacated
+- **Date:** 17 Dec 2026 · **Panel:** Prost (author), Kovner (D.J., by designation). Taranto recused after argument (Rule 47.11) · **Area:** US patents / s.101 / damages
+- **Primary (opened via WebFetch extracts):** https://www.cafc.uscourts.gov/opinions-orders/24-2350.OPINION.12-17-2026_2802051.pdf · **Secondary:** https://ipwatchdog.com/2026/12/18/federal-circuit-vacates-525-million-damages-award-against-aws/
+- **Lens:** Tue · **Priority:** High
+- **Status:** PUBLISHED 29 Dec 2026, https://www.prasaip.com/us-software-patent-eligibility-kove-v-aws/ (PR #97, merged 06:54 UTC / 12:24 IST, merge 2487d90). Byline Sanath V Madgula. Company LinkedIn urn:li:share:7543571631235997697 with both founders tagged. Hostinger cache purged (both domains), GSC indexing requested, Bing URL submitted. IndexNow NOT sent (tool approval unanswered).
+
+### 368. CEMCO v KPSI (Fed. Cir.): assignor estoppel does not require assignee reliance, Dyk J dissenting
+- **Date:** c. 22 Dec 2026 · **Primary not opened** · **Secondary:** IPWatchdog 22 Dec 2026 · **Lens:** Tue · **Priority:** Medium (India angle: Cadila v Abburi Ramaiah article)
+
+### 369. Intel v Squires, SCOTUS No. 26-73: certiorari denied (Fintiv APA challenge), reported 10 Dec 2026
+- **Primary not opened** (order list) · **Secondary:** https://ipwatchdog.com/2026/12/10/scotus-monday-denials-include-challenges-to-ptab-discretionary-denial-doctrine-post-remand-claim-construction-changes/ · **Lens:** Tue · **Priority:** Medium · **Action:** update /ipr-discretionary-denial-settled-expectations/ (key points still say pending)
