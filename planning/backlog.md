@@ -317,6 +317,8 @@ Rule: before writing any item, open and verify the primary source yourself. Item
 | 367 | published (PR #97) | PUBLISHED 29 Dec 2026, https://www.prasaip.com/us-software-patent-eligibility-kove-v-aws/ (PR #97, merged 06:54 UTC / 12:24 IST, merge 2487d90). Byline Sanath V Madgula. Opinion PDF read via WebFetch extracts only. |
 | 368 | open | Added 29 Dec 2026. Secondary only (IPWatchdog 22 Dec 2026). |
 | 369 | open | Added 29 Dec 2026. Update for /ipr-discretionary-denial-settled-expectations/. Secondary only. |
+| 370 | published (PR #98) | PUBLISHED 30 Dec 2026, https://www.prasaip.com/eu-regulatory-data-protection-pharma-reform/ (PR #98, merged 04:03 UTC / 09:33 IST, merge 3f8dbfd). Byline Praneetha K Rasbag. |
+| 371 | open | Added 30 Dec 2026. Update for item 354. Primary not opened. |
 
 # PRASA IP: Verified Theme Backlog (Oct 2025 to 29 Sep 2026)
 
@@ -3079,3 +3081,16 @@ Updates noted 10 Nov 2026: item 283 Google v DDC opinion opened (https://www.caf
 
 ### 369. Intel v Squires, SCOTUS No. 26-73: certiorari denied (Fintiv APA challenge), reported 10 Dec 2026
 - **Primary not opened** (order list) · **Secondary:** https://ipwatchdog.com/2026/12/10/scotus-monday-denials-include-challenges-to-ptab-discretionary-denial-doctrine-post-remand-claim-construction-changes/ · **Lens:** Tue · **Priority:** Medium · **Action:** update /ipr-discretionary-denial-settled-expectations/ (key points still say pending)
+
+## Items added 30 December 2026 (Wednesday, Europe and UK lens)
+
+### 370. Directive (EU) 2026/2649 (EU pharma package): regulatory data protection 8 years plus 1 year market protection, extensions, repurposing incentive
+- **Date:** published OJ L 3 Dec 2026 (signed 25 Nov 2026), in force on the twentieth day after publication (Art 223), transposition and repeal of 2001/83/EC from 24 Dec 2028 (Arts 220, 222) · **Jurisdiction:** EU · **Area:** Pharma regulatory exclusivity / SPC / Bolar
+- **Summary:** Art 83 (8 years RDP, 9 with Reg 2026/2648 Art 41(1); 1 year RMP), Art 84 (12 month extensions for unmet need, comparative trials, EU first filing within 90 days; one year for new indication; two year cap), Art 85 (unmet need), Art 86 (4 years RDP for repurposing), Art 87 (Bolar), Art 88 (paediatric SPC extension), Art 221(5) (old periods for reference products applied for before 24 Dec 2028).
+- **Primary (opened via WebFetch extracts):** https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ%3AL_202602649 ; 21 CFR 314.108 (law.cornell.edu); 42 U.S.C. 262(k)(7) (govinfo); MHRA explanatory notes on UK data and market exclusivity (gov.uk, 6 Nov 2026); TRIPS Art 39 (WTO analytical index); CDSCO FAQ on NDCT Rules 2019 · **Secondary:** https://www.crowell.com/en/insights/client-alerts/the-new-eu-pharma-package-has-been-published-what-does-it-entail-and-what-comes-next
+- **Lens:** Wed · **Priority:** High
+- **Status:** PUBLISHED 30 Dec 2026, https://www.prasaip.com/eu-regulatory-data-protection-pharma-reform/ (PR #98, merged 04:03 UTC / 09:33 IST, merge 3f8dbfd). Byline Praneetha K Rasbag. Owner approved 09:09 IST. Hostinger cache purged (both domains), IndexNow submitted (article and /knowledge-centre/), GSC indexing requested, Bing URL submitted. Company LinkedIn NOT posted (LinkedIn session signed out mid-compose); post by hand from /mnt/user-data/outputs/article-preview/eu-regulatory-data-protection-pharma-reform-linkedin-2026-12-30.txt.
+
+### 371. Getty Images v Stability AI [2026] EWCA Civ 1599 (Court of Appeal, Arnold LJ, 10 Dec 2026): appeal dismissed, "article" in CDPA ss.22 and 23 limited to tangible objects, model weights not an infringing copy, no UK distribution via Hugging Face
+- **Primary not opened** (caselaw.nationalarchives.gov.uk URL refused by fetch allowlist) · **Secondary:** https://www.burges-salmon.com/articles/102ofa3/getty-images-v-stability-ai-court-of-appeal-dismisses-gettys-appeal ; https://ipkitten.blogspot.com/2026/12/stability-ai-v-getty-images-sparkly.html
+- **Lens:** Wed or Fri · **Priority:** High (update item 354; write once the judgment can be read in full)
