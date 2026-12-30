@@ -117,6 +117,7 @@ function prasa_ip_static_map() {
         'types-of-patent-applications-india' => 'types-of-patent-applications-india.html',
         'bolar-exemption-india-api-exports' => 'bolar-exemption-india-api-exports.html',
         'us-software-patent-eligibility-kove-v-aws' => 'us-software-patent-eligibility-kove-v-aws.html',
+        'eu-regulatory-data-protection-pharma-reform' => 'eu-regulatory-data-protection-pharma-reform.html',
         'patent-filing-report-2026-india-world' => 'patent-filing-report-2026-india-world.html',
         'iphone-duo-trademark-duolingo-surface-duo' => 'iphone-duo-trademark-duolingo-surface-duo.html',
         'gui-icon-design-registration-india' => 'gui-icon-design-registration-india.html',
