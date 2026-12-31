@@ -207,7 +207,7 @@ Rule: before writing any item, open and verify the primary source yourself. Item
 | 212 | open | Primary opened by scan agent 29 Oct 2026 (Indian Kanoon). |
 | 213 | open | Primary opened by scan agent 29 Oct 2026 (Indian Kanoon). Parallel order (doc/142739069) not opened. |
 | 214 | open | Primary opened by scan agent 29 Oct 2026 (Indian Kanoon). Thin alone; use in a round up. |
-| 215 | open | Primary not opened (LiveLaw only). Next listing 29 Oct 2026. |
+| 215 | published (PR #102) | PUBLISHED 31 Dec 2026, https://www.prasaip.com/personality-rights-india-kriti-sanon/ (PR #102, merged 10:37 UTC / 16:07 IST, merge 116578a). Byline Sanath V Madgula. Owner approved 15:48 IST. |
 | 201 | open | Secondary opened (Patently-O, partly paywalled). |
 | 202 | open | Secondary opened (IPWatchdog). |
 | 203 | open | Secondary opened (IPKat). |
@@ -2254,6 +2254,8 @@ Scan note 21 Oct 2026: Google search merging CAFC item reported by IPWatchdog is
 - **Date:** 16 Oct 2026 (next listing 29 Oct 2026) · **Jurisdiction:** India (Delhi HC) · **Area:** Personality rights
 - **Secondary:** https://www.livelaw.in/high-court/delhi-high-court/kriti-sanon-personality-right-protection-plea-555014 (order not opened)
 - **Weekday lens:** Thu · **Priority:** Medium
+- **Update 31 Dec 2026:** Interim order of 29 Oct 2026 (Kaurav J, CS(COMM) 1132/2026, I.A. 28987/2026), listed 10 Dec 2026 (outcome not found). Primary: https://www.livelawbiz.com/pdf_upload/2026/11/04/kriti-sanon-709916.pdf (WebFetch paragraph extracts, not full verbatim text). Paras 18, 19, 21, 22, 23, 24, 26, 32, 33.
+- **Status:** PUBLISHED 31 Dec 2026, https://www.prasaip.com/personality-rights-india-kriti-sanon/ (PR #102, merged 10:37 UTC / 16:07 IST, merge 116578a). Byline Sanath V Madgula. Owner approved 15:48 IST. Live checks pass (title, canonical, index,follow, JSON-LD with one BreadcrumbList, images 200, Knowledge Centre card, sitemap, no horizontal scroll at 375 px). Hostinger cache purged (both domains), IndexNow submitted (article and /knowledge-centre/), GSC indexing requested, Bing URL submitted. Company LinkedIn urn:li:activity:7544360174854213632 with both founders tagged. Related watch: Madhuri Dixit Nene v Meta Platforms, CS(COMM) 1345/2026, listed 7 Jan 2027 (secondary only).
 
 ## Detailed entries added 29 October 2026 (weekday scan)
 
