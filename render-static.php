@@ -119,6 +119,7 @@ function prasa_ip_static_map() {
         'us-software-patent-eligibility-kove-v-aws' => 'us-software-patent-eligibility-kove-v-aws.html',
         'eu-regulatory-data-protection-pharma-reform' => 'eu-regulatory-data-protection-pharma-reform.html',
         'personality-rights-india-kriti-sanon' => 'personality-rights-india-kriti-sanon.html',
+        'drm-circumvention-section-1201-india-65a' => 'drm-circumvention-section-1201-india-65a.html',
         'patent-filing-report-2026-india-world' => 'patent-filing-report-2026-india-world.html',
         'iphone-duo-trademark-duolingo-surface-duo' => 'iphone-duo-trademark-duolingo-surface-duo.html',
         'gui-icon-design-registration-india' => 'gui-icon-design-registration-india.html',
