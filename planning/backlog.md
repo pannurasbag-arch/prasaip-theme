@@ -319,6 +319,7 @@ Rule: before writing any item, open and verify the primary source yourself. Item
 | 369 | open | Added 29 Dec 2026. Update for /ipr-discretionary-denial-settled-expectations/. Secondary only. |
 | 370 | published (PR #98) | PUBLISHED 30 Dec 2026, https://www.prasaip.com/eu-regulatory-data-protection-pharma-reform/ (PR #98, merged 04:03 UTC / 09:33 IST, merge 3f8dbfd). Byline Praneetha K Rasbag. |
 | 371 | open | Added 30 Dec 2026. Update for item 354. Primary not opened. |
+| 372 | published (PR #106) | PUBLISHED 2 Jan 2027, https://www.prasaip.com/drm-circumvention-section-1201-india-65a/ (PR #106, merged 02:34 UTC / 08:04 IST, merge b8696f7). Byline Praneetha K Rasbag. Owner approved 07:48 IST. Route line in render-static.php included. Company LinkedIn post 2 Jan 2027. |
 
 # PRASA IP: Verified Theme Backlog (Oct 2025 to 29 Sep 2026)
 
@@ -332,6 +333,11 @@ Compiled 29 September 2026. There are 34 items, newest first. Topics the blog ha
 
 | # | Date | Jurisdiction | Area | Short title | Day | Priority |
 |---|---|---|---|---|---|---|
+| 373 | Evergreen | India | Patent / prosecution | OWNER PRIORITY 1 (gap check 2 Jan 2027): How to reply to a patent FER in India. Verify every section and rule number from primary sources. Rule 36. | Any | High |
+| 374 | Evergreen | India | Trade mark / opposition | OWNER PRIORITY 2 (gap check 2 Jan 2027): Trade mark opposition in India. Verify every section and rule number from primary sources. Rule 36. | Any | High |
+| 375 | Evergreen | India | Patent / opposition | OWNER PRIORITY 3 (gap check 2 Jan 2027): Pre-grant and post-grant patent opposition in India. Verify every section and rule number from primary sources. Rule 36. | Any | High |
+| 376 | Evergreen | India | Copyright / registration | OWNER PRIORITY 4 (gap check 2 Jan 2027): Copyright registration in India, including software. Verify every section and rule number from primary sources. Rule 36. | Any | High |
+| 377 | Evergreen | India | Patent / PCT | OWNER PRIORITY 5 (gap check 2 Jan 2027): Filing a PCT application from India. Verify every section and rule number from primary sources. Rule 36. | Any | High |
 | 1 | 8 Sep 2026 | EU (CJEU) | Trade mark | Inter IKEA v Vlaams Belang: free speech as "due cause" | Thu | High |
 | 2 | 4 Sep 2026 | India (CGPDTM) | Patent | Draft Pharma and Biotech Examination Guidelines 2026 | Mon | High |
 | 3 | 3 Sep 2026 | EPO | Patent | G 1/25: when the description must be adapted | Wed | High |
@@ -3096,3 +3102,9 @@ Updates noted 10 Nov 2026: item 283 Google v DDC opinion opened (https://www.caf
 ### 371. Getty Images v Stability AI [2026] EWCA Civ 1599 (Court of Appeal, Arnold LJ, 10 Dec 2026): appeal dismissed, "article" in CDPA ss.22 and 23 limited to tangible objects, model weights not an infringing copy, no UK distribution via Hugging Face
 - **Primary not opened** (caselaw.nationalarchives.gov.uk URL refused by fetch allowlist) · **Secondary:** https://www.burges-salmon.com/articles/102ofa3/getty-images-v-stability-ai-court-of-appeal-dismisses-gettys-appeal ; https://ipkitten.blogspot.com/2026/12/stability-ai-v-getty-images-sparkly.html
 - **Lens:** Wed or Fri · **Priority:** High (update item 354; write once the judgment can be read in full)
+
+### 372. US Copyright Office NPRM, tenth triennial section 1201 proceeding (Docket No. 2026-4, published 28 Oct 2026): all exemptions but medical device repair to be renewed, ten new classes, opposition comments due 22 Feb 2027
+- **Primary (opened via WebFetch extracts):** https://public-inspection.federalregister.gov/2026-21939.pdf ; https://www.copyright.gov/1201/2027/ ; 17 U.S.C. 1201 ; 37 CFR 201.40 ; Copyright Act 1957 s.65A ; Directive 2001/29/EC Art 6 ; Directive (EU) 2019/790 Art 7 ; CDPA 1988 s.296ZE and Sch 5A
+- **Lens:** Fri (copyright, AI, repair) · **Priority:** High (time sensitive, opposition round closes 22 Feb 2027; final rule due Oct 2027, update then)
+- 1 Jan 2027: item 371 (Getty v Stability, EWCA) rechecked, National Archives URL still refused by fetch allowlist, left open.
+
