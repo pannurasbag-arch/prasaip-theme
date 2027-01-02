@@ -118,6 +118,8 @@ function prasa_ip_static_map() {
         'bolar-exemption-india-api-exports' => 'bolar-exemption-india-api-exports.html',
         'us-software-patent-eligibility-kove-v-aws' => 'us-software-patent-eligibility-kove-v-aws.html',
         'eu-regulatory-data-protection-pharma-reform' => 'eu-regulatory-data-protection-pharma-reform.html',
+        'personality-rights-india-kriti-sanon' => 'personality-rights-india-kriti-sanon.html',
+        'drm-circumvention-section-1201-india-65a' => 'drm-circumvention-section-1201-india-65a.html',
         'patent-filing-report-2026-india-world' => 'patent-filing-report-2026-india-world.html',
         'iphone-duo-trademark-duolingo-surface-duo' => 'iphone-duo-trademark-duolingo-surface-duo.html',
         'gui-icon-design-registration-india' => 'gui-icon-design-registration-india.html',
@@ -151,7 +153,7 @@ function prasa_ip_transform_static_html($html) {
     $home = trailingslashit(home_url('/'));
     $html = str_replace(
         array('href="styles.css"', 'src="script.js"', 'src="hero3d.js"', 'href="photo3d.css"', 'href="models3d.css"', 'src="photo3d.js"', 'src="models3d.js"', 'href="favicon.svg"', 'src="assets/', 'srcset="assets/', ' 320w, assets/', 'href="assets/'),
-        array('href="' . esc_url($base . 'styles.css?ver=20261201v1') . '"', 'src="' . esc_url($base . 'script.js?ver=20261108v1') . '"', 'src="' . esc_url($base . 'hero3d.js?ver=20261016v3') . '"', 'href="' . esc_url($base . 'photo3d.css?ver=20261016v1') . '"', 'href="' . esc_url($base . 'models3d.css?ver=20261016v1') . '"', 'src="' . esc_url($base . 'photo3d.js?ver=20261016v1') . '"', 'src="' . esc_url($base . 'models3d.js?ver=20261016v1') . '"', 'href="' . esc_url($base . 'favicon.svg') . '"', 'src="' . esc_url($base . 'assets/'), 'srcset="' . esc_url($base . 'assets/'), ' 320w, ' . esc_url($base . 'assets/'), 'href="' . esc_url($base . 'assets/')),
+        array('href="' . esc_url($base . 'styles.css?ver=20270102v1') . '"', 'src="' . esc_url($base . 'script.js?ver=20261108v1') . '"', 'src="' . esc_url($base . 'hero3d.js?ver=20261016v3') . '"', 'href="' . esc_url($base . 'photo3d.css?ver=20261016v1') . '"', 'href="' . esc_url($base . 'models3d.css?ver=20261016v1') . '"', 'src="' . esc_url($base . 'photo3d.js?ver=20261016v1') . '"', 'src="' . esc_url($base . 'models3d.js?ver=20261016v1') . '"', 'href="' . esc_url($base . 'favicon.svg') . '"', 'src="' . esc_url($base . 'assets/'), 'srcset="' . esc_url($base . 'assets/'), ' 320w, ' . esc_url($base . 'assets/'), 'href="' . esc_url($base . 'assets/')),
         $html
     );
     // Theme v2: serif display face and one shared footer for every page.
